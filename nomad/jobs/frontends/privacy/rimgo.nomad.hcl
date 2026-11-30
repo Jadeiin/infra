@@ -33,7 +33,7 @@ job "rimgo" {
       user = "nobody"
 
       config {
-        image           = "codeberg.org/rimgo/rimgo:1.4.2"
+        image           = "codeberg.org/rimgo/rimgo:2.1.0"
         ports           = ["http"]
         readonly_rootfs = true
         security_opt    = ["no-new-privileges"]
