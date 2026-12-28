@@ -26,7 +26,7 @@ job "trala" {
       driver = "docker"
 
       config {
-        image = "ghcr.io/dannybouwers/trala:0.19.1"
+        image = "ghcr.io/dannybouwers/trala:0.20.3"
         ports = ["http"]
       }
 
