@@ -69,7 +69,7 @@ job "traefik" {
       driver = "docker"
 
       config {
-        image = "traefik:v3.8.0"
+        image = "traefik:v3.8.3"
         #ports        = ["http", "https", "api"]
         network_mode = "host"
         args = [
