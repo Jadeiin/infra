@@ -27,7 +27,7 @@ job "komari" {
       driver = "docker"
 
       config {
-        image = "ghcr.io/komari-monitor/komari:1.7.0"
+        image = "ghcr.io/komari-monitor/komari:1.7.1"
         ports = ["http"]
       }
 
